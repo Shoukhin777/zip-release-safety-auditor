@@ -1,0 +1,28 @@
+# ZIP Release Safety Auditor
+
+> Inspect ZIP archive metadata for risky paths, name collisions, special files and suspicious declared sizes before extraction.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: ZIP archive and optional thresholds
+- Outputs: Bounded metadata findings without member names
+- Example: `python tool.py release.zip`
+- Limitations: Does not decompress, validate content or prove extraction safety.
+- Topics: archive, python, release-engineering, security-audit, zip, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.

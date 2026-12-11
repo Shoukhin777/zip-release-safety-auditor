@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Inspect ZIP archive metadata for risky paths, name collisions, special files and suspicious declared sizes before extraction.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | ZIP archive and optional thresholds |
+| Output | Bounded metadata findings without member names |
+| Limits | Does not decompress, validate content or prove extraction safety. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py release.zip
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Archive #Python #ReleaseEngineering #SecurityAudit #Zip #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Inspect ZIP member metadata for unsafe paths, collisions, special files and suspicious size limits without extracting.
 
 ## Usage (Python 3.10+)

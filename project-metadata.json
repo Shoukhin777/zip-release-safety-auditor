@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "zip-release-safety-auditor",
+  "title": "ZIP Release Safety Auditor",
+  "summary": "Inspect ZIP archive metadata for risky paths, name collisions, special files and suspicious declared sizes before extraction.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py release.zip",
+    "inputs": "ZIP archive and optional thresholds",
+    "outputs": "Bounded metadata findings without member names",
+    "documentation": "README.md",
+    "limitations": "Does not decompress, validate content or prove extraction safety."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "archive",
+    "python",
+    "release-engineering",
+    "security-audit",
+    "zip",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Archive",
+    "#Python",
+    "#ReleaseEngineering",
+    "#SecurityAudit",
+    "#Zip",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Inspect ZIP archive metadata for risky paths, name collisions, special files and suspicious declared sizes before extraction. Inputs: ZIP archive and optional thresholds. Outputs: Bounded metadata findings without member names. Limits: Does not decompress, validate content or prove extraction safety.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}
